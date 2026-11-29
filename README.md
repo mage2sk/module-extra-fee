@@ -233,6 +233,10 @@ The module has no uninstall routine. Disabling it leaves the tables `panth_extra
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-extra-fee/issues](https://github.com/mage2sk/module-extra-fee/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## License
 
 Free and open source under the MIT License. See [LICENSE.txt](LICENSE.txt).
