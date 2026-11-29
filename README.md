@@ -229,7 +229,7 @@ The module has no uninstall routine. Disabling it leaves the tables `panth_extra
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-extra-fee.html](https://kishansavaliya.com/magento-2-extra-fee.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-extra-fee/issues](https://github.com/mage2sk/module-extra-fee/issues)
 
