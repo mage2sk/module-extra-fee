@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-extra-fee",
     "description": "Panth Extra Fee \u2014 add configurable extra fees and surcharges to Magento 2 checkout based on payment method, customer group, country/region, products, categories, order amount, and more. Fixed, percentage, or combined fee calculation with full tax and refund support.",
     "type": "magento2-module",
-    "version": "1.1.8",
+    "version": "1.1.9",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -28,7 +28,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-sales": "^103.0",
         "magento/module-quote": "^101.2",

@@ -51,7 +51,7 @@ class DataProvider extends AbstractDataProvider
         foreach ($items as $rule) {
             $ruleData = $rule->getData();
             $ruleData = $this->convertMultiValueFields($ruleData);
-            $this->loadedData[$rule->getId()] = $ruleData;
+            $this->loadedData[$rule->getId() ?? ''] = $ruleData;
         }
 
         $persistedData = $this->dataPersistor->get('panth_extra_fee_rule');
@@ -60,7 +60,7 @@ class DataProvider extends AbstractDataProvider
             $rule->setData($persistedData);
             $ruleData = $rule->getData();
             $ruleData = $this->convertMultiValueFields($ruleData);
-            $this->loadedData[$rule->getId()] = $ruleData;
+            $this->loadedData[$rule->getId() ?? ''] = $ruleData;
             $this->dataPersistor->clear('panth_extra_fee_rule');
         }
 
